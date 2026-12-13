@@ -139,7 +139,7 @@ const PortfolioExport: React.FC = () => {
                         </div>
                         <div>
                             <p className="text-[9px] font-bold text-neutral-400 uppercase tracking-widest mb-1">Based In</p>
-                            <p className="text-[11px] font-semibold text-neutral-800">ABU DHABI, UAE</p>
+                            <p className="text-[11px] font-semibold text-neutral-800">REMOTE · UTC+3/+4</p>
                             <p className="text-[11px] font-semibold text-neutral-800">SEOUL, KOREA</p>
                         </div>
                     </div>

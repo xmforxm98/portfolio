@@ -111,7 +111,7 @@ const LandingPage: React.FC = () => {
             <GradualBlur
                 target="page"
                 position="bottom"
-                height="12rem"
+                height="9rem"
                 strength={3}
                 divCount={10}
                 curve="bezier"

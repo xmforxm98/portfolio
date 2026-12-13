@@ -16,21 +16,21 @@ const LandingHero: React.FC<LandingHeroProps> = ({ isChatActive }) => {
                 <motion.header
                     exit={{ opacity: 0, y: -100, scale: 0.9, filter: 'blur(30px)' }}
                     transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
-                    className="text-center mb-12 flex flex-col items-center select-none"
+                    className="text-center mb-8 flex flex-col items-center select-none"
                 >
                     <motion.div
                         initial={{ opacity: 0, scale: 0.8 }}
                         animate={{ opacity: 1, scale: 1 }}
                         transition={{ delay: 0.2, type: "spring" }}
-                        className="mb-8 w-32 h-14 flex items-center justify-center relative group"
+                        className="mb-6 w-32 h-14 flex items-center justify-center relative group"
                     >
                         <HerPulsar />
                     </motion.div>
-                    <h1 className="text-5xl md:text-5xl font-serif mb-6 text-[#1a1a1a] tracking-tight leading-[0.9] antialiased">
+                    <h1 className="text-5xl md:text-5xl font-serif mb-5 text-[#1a1a1a] tracking-tight leading-[0.9] antialiased">
                         Hello, I'm <br className="md:hidden" /> Yongwoo.
                     </h1>
-                    <div className="h-px w-24 bg-gradient-to-r from-transparent via-black/10 to-transparent mb-6" />
-                    <p className="text-[9px] md:text-[11px] tracking-[.5em] text-[#999] font-black uppercase mb-8 text-balance px-2">
+                    <div className="h-px w-24 bg-gradient-to-r from-transparent via-black/10 to-transparent mb-5" />
+                    <p className="text-[9px] md:text-[11px] tracking-[.5em] text-[#999] font-black uppercase mb-6 text-balance px-2">
                         INDEPENDENT AI PRODUCT DESIGNER · 7+ YRS · AI-NATIVE WORKFLOWS &amp; DESIGN SYSTEMS
                     </p>
 

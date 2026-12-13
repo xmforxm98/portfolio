@@ -16,7 +16,7 @@ const SprintCta: React.FC = () => {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.35, duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-            className="mt-10 w-full max-w-[620px] px-2"
+            className="mt-8 w-full max-w-[620px] px-2"
         >
             <div className="relative rounded-[28px] border border-black/[0.06] bg-white/45 backdrop-blur-xl px-6 py-6 md:px-8 shadow-[0_18px_60px_rgba(0,0,0,0.045)]">
                 <div className="flex items-center justify-center gap-2.5">
