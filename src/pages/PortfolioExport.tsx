@@ -160,7 +160,7 @@ const PortfolioExport: React.FC = () => {
                 <header className="mb-12 flex justify-between items-start">
                     <div>
                         <h2 className="text-3xl font-bold font-outfit text-neutral-900 mb-1 tracking-tight">Yongwoo Kim</h2>
-                        <p className="text-amber-600 font-bold text-[10px] tracking-widest uppercase mb-4">Product Designer & AI UX Specialist</p>
+                        <p className="text-amber-600 font-bold text-[10px] tracking-widest uppercase mb-4">Independent AI Product Designer</p>
 
                         <div className="flex flex-col gap-1.5">
                             <div className="flex items-center gap-2 text-[10px] text-neutral-600">
@@ -263,7 +263,7 @@ const PortfolioExport: React.FC = () => {
                 <footer className="mt-8 pt-6 border-t border-neutral-50 flex justify-between items-center text-[8px] text-neutral-400 uppercase font-black tracking-widest">
                     <div>Yongwoo Kim — Resume 2026</div>
                     <div className="flex gap-4">
-                        <span>LinkedIn: yongwoo-kim</span>
+                        <span>LinkedIn: aiden-yongwoo-kim</span>
                         <span>Email: yongwoo.kim@strate.design</span>
                     </div>
                 </footer>

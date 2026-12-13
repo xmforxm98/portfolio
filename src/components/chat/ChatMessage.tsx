@@ -144,7 +144,7 @@ const ChatMessage: React.FC<ChatMessageProps> = ({ msg, onProjectClick }) => {
                                     </div>
                                     <ArrowUpRight size={20} className="text-gray-200 group-hover:text-amber-500 transition-colors" />
                                 </a>
-                                <a href="#" className="flex items-center gap-5 p-6 rounded-[32px] bg-black/[0.02] hover:bg-white hover:shadow-xl hover:scale-[1.02] transition-all group border border-transparent hover:border-black/5">
+                                <a href={msg.data.linkedinUrl || `https://${msg.data.linkedin}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-5 p-6 rounded-[32px] bg-black/[0.02] hover:bg-white hover:shadow-xl hover:scale-[1.02] transition-all group border border-transparent hover:border-black/5">
                                     <div className="w-12 h-12 rounded-2xl bg-white flex items-center justify-center shadow-lg text-blue-600">
                                         <Linkedin size={22} />
                                     </div>

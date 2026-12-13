@@ -41,7 +41,7 @@ const AboutCard = ({ onAsk }: { onAsk?: (question: string) => void }) => {
                         </div>
                         <div className="flex flex-col text-white">
                             <span className="text-sm font-bold leading-none tracking-wide">@yongwoo.kim</span>
-                            <span className="text-[10px] font-medium opacity-70 mt-1">Abu Dhabi, UAE</span>
+                            <span className="text-[10px] font-medium opacity-70 mt-1">Remote · UTC+3/+4</span>
                         </div>
                     </div>
 
@@ -65,7 +65,7 @@ const AboutCard = ({ onAsk }: { onAsk?: (question: string) => void }) => {
             >
                 <div className="flex items-center gap-2 mb-8">
                     <div className="w-1.5 h-1.5 rounded-full bg-amber-500" />
-                    <span className="text-[10px] font-black tracking-[0.3em] text-gray-400 uppercase">Data-driven Product designer / Master Degree in France</span>
+                    <span className="text-[10px] font-black tracking-[0.3em] text-gray-400 uppercase">Independent AI Product Designer · 7+ yrs · MA in Design, Paris</span>
                 </div>
 
                 <h2 className="text-4xl md:text-5xl font-serif mb-8 text-[#1a1a1a] tracking-tight antialiased text-balance">
@@ -73,7 +73,7 @@ const AboutCard = ({ onAsk }: { onAsk?: (question: string) => void }) => {
                 </h2>
 
                 <p className="text-[#666] text-lg leading-relaxed mb-12 antialiased font-light max-w-2xl text-balance">
-                    I'm a passionate designer with expertise in UX/UI & product design, and AI solutions. I earned my Master's degree in Paris, France. I specialize in creating user-centered designs that bridge the gap between complex AI technologies and intuitive user experiences.
+                    I'm an AI Product Designer with 7+ years turning high-complexity AI and data into interfaces people actually use. Most recently I led UX/UI for AI products at Presight.ai (G42); before that I co-founded RedKurtain and led AI product design at SmartMind. I hold an MA in Mobility Design from Strate, Paris, and today I work independently with teams worldwide — through 2-week AI UX sprints and fractional design lead engagements.
                 </p>
 
 
@@ -178,7 +178,7 @@ const AboutCard = ({ onAsk }: { onAsk?: (question: string) => void }) => {
                             <h3 className="text-lg font-serif italic text-gray-800">Skills & Focus</h3>
                         </div>
                         <div className="flex flex-wrap gap-2 pl-8 ml-4">
-                            {["UX/UI", "Product Design", "AI Solutions", "Autonomous UX", "HMI Design", "Mobility"].map(skill => (
+                            {["AI-Native Workflows", "Design Systems", "Data-Dense B2B", "AI Solutions", "UX/UI", "Product Design", "Autonomous UX", "HMI Design"].map(skill => (
                                 <span key={skill} className="px-4 py-2 rounded-full border border-black/5 bg-white/40 text-[10px] font-black tracking-widest text-gray-500 uppercase">
                                     {skill}
                                 </span>

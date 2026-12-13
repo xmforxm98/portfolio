@@ -48,10 +48,16 @@ const ChatPage: React.FC = () => {
     };
 
     const ExperienceKnowledge: Record<string, ExperienceQA[]> = {
+        'independent': [
+            {
+                triggers: ['independent', 'currently', 'current', 'now', 'fractional', 'sprint', 'freelance', 'available', 'availability', 'hire'],
+                answer: "I work **independently** now — as an AI Product Designer with 7+ years in AI-native products. I take on **2-week AI UX sprints** and **fractional design lead** engagements (remote, US/EU/MENA overlap), focused on AI-native workflows, design systems, and data-dense B2B products.\n\nBest way to start: **yongwoo.kim@strate.design**\n\nBefore this I spent three years at **Presight.ai (G42)** designing AI products for complex, data-heavy environments."
+            }
+        ],
         'presight': [
             {
-                triggers: ['presight', 'ux/ui designer', 'current', 'abu dhabi', 'uae', 'ai onthology'],
-                answer: "At **Presight.ai** (2023-Present), I lead the design for the **AI Chat Integration: Data-Driven UX Environment** and the **Scalable Chart System & Internal Dashboard Builder**.",
+                triggers: ['presight', 'ux/ui designer', 'abu dhabi', 'uae', 'ai onthology'],
+                answer: "At **Presight.ai** (2023–2026), I led the design for the **AI Chat Integration: Data-Driven UX Environment** and the **Scalable Chart System & Internal Dashboard Builder**.",
                 contentType: 'projects_brief',
                 data: [allProjects[0], allProjects[2]]
             }

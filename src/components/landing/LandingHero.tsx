@@ -2,6 +2,7 @@ import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import HerPulsar from '../ui/HerPulsar';
+import SprintCta from './SprintCta';
 
 interface LandingHeroProps {
     isChatActive: boolean;
@@ -29,8 +30,8 @@ const LandingHero: React.FC<LandingHeroProps> = ({ isChatActive }) => {
                         Hello, I'm <br className="md:hidden" /> Yongwoo.
                     </h1>
                     <div className="h-px w-24 bg-gradient-to-r from-transparent via-black/10 to-transparent mb-6" />
-                    <p className="text-[10px] md:text-[11px] tracking-[.6em] text-[#999] font-black uppercase mb-8">
-                        DATA-DRIVEN UX/UI DESIGNER • AI SOLUTION SPECIALIST • MA in design
+                    <p className="text-[9px] md:text-[11px] tracking-[.5em] text-[#999] font-black uppercase mb-8 text-balance px-2">
+                        INDEPENDENT AI PRODUCT DESIGNER · 7+ YRS · AI-NATIVE WORKFLOWS &amp; DESIGN SYSTEMS
                     </p>
 
                     <div className="flex gap-4 items-center">
@@ -48,6 +49,8 @@ const LandingHero: React.FC<LandingHeroProps> = ({ isChatActive }) => {
                             Portfolio
                         </button>
                     </div>
+
+                    <SprintCta />
                 </motion.header>
             )}
         </AnimatePresence>

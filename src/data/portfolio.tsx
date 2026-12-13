@@ -698,7 +698,8 @@ export const allProjects: Project[] = [
 ];
 
 export const experienceData: Experience[] = [
-    { year: "2023 - Present", role: "AI UX/UI Designer", company: "Presight.ai", location: "Abu Dhabi - UAE", desc: "AI Solution Platform" },
+    { year: "2026 - Present", role: "Independent AI Product Designer", company: "Independent / Fractional", location: "Remote", desc: "2-week AI UX sprints, design systems, data-dense B2B products" },
+    { year: "2023 - 2026", role: "AI UX/UI Designer", company: "Presight.ai", location: "Abu Dhabi - UAE", desc: "AI Solution Platform (G42)" },
     { year: "2022 - 2023", role: "Co-Founder", company: "RedKurtain, Inc.", location: "Seoul - South Korea", desc: "PL@Y2 - Culture Activity App, 4th generation Musical Ticket Booking Solution" },
     { year: "2020 - 2022", role: "Lead AI Product designer", company: "SmartMind. Inc.", location: "Seoul - South Korea", desc: "ThanoSQL, AI Solutions" },
     { year: "2019", role: "Product Designer", company: "PSA Citroen Prolab", location: "Paris - France", desc: "Next generation light design, Autonomous car UX design" },
@@ -715,9 +716,9 @@ export const educationData: Education[] = [
 export const contactInfo = {
     email: "yongwoo.kim@strate.design",
     phone: "+82-10-2027-1169",
-    linkedin: "linkedin.com/in/yongwoo-kim",
-    linkedinUrl: "https://www.linkedin.com/in/yongwoo-kim",
-    location: "Abu Dhabi, UAE"
+    linkedin: "linkedin.com/in/aiden-yongwoo-kim",
+    linkedinUrl: "https://www.linkedin.com/in/aiden-yongwoo-kim",
+    location: "Remote · UTC+3/+4"
 };
 
 export const initialSuggestions = [

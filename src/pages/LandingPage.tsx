@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { motion, useScroll, useSpring } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 
@@ -15,11 +15,27 @@ import GradualBlur from '../components/GradualBlur';
 import { allProjects, initialSuggestions } from '../data/portfolio';
 import type { Message, Project } from '../types/chat';
 
+const INTRO_MESSAGES: Message[] = [
+    {
+        id: 1,
+        type: 'ai',
+        contentType: 'text',
+        content: "👋 Hi — I'm YONGWOO KIM, an AI Product Designer with 7+ years of experience."
+    },
+    {
+        id: 2,
+        type: 'ai',
+        contentType: 'text',
+        content: "I design AI-native workflows, design systems, and data-dense B2B products — most recently at Presight.ai (G42), now independently with teams worldwide. Curious about something?"
+    }
+];
+
 const LandingPage: React.FC = () => {
     const navigate = useNavigate();
-    const [messages, setMessages] = useState<Message[]>([]);
-    const [showSuggestions, setShowSuggestions] = useState(false);
-    const [isTyping, setIsTyping] = useState(false);
+    // Greeting, positioning, and suggestions render on the first paint (no delay).
+    const messages: Message[] = INTRO_MESSAGES;
+    const showSuggestions = true;
+    const isTyping = false;
     const [selectedProject, setSelectedProject] = useState<Project | null>(null);
     const [isModalOpen, setIsModalOpen] = useState(false);
 
@@ -29,32 +45,6 @@ const LandingPage: React.FC = () => {
         damping: 30,
         restDelta: 0.001
     });
-
-    useEffect(() => {
-        // Initial Greeting Flow for Landing
-        const timers = [
-            setTimeout(() => {
-                setMessages([{
-                    id: 1,
-                    type: 'ai',
-                    contentType: 'text',
-                    content: '👋 안녕하세요! I\'m YONGWOO KIM, a AI Product designer.'
-                }]);
-            }, 1000),
-            setTimeout(() => setIsTyping(true), 2500),
-            setTimeout(() => {
-                setIsTyping(false);
-                setMessages(prev => [...prev, {
-                    id: 2,
-                    type: 'ai',
-                    contentType: 'text',
-                    content: 'Currently, I\'m at Presight.ai, where I bridge the gap between high-complexity AI and human intuition. Curious about something?'
-                }]);
-                setShowSuggestions(true);
-            }, 4500)
-        ];
-        return () => timers.forEach(t => clearTimeout(t));
-    }, []);
 
     const handleSuggestionClick = (suggestion: string) => {
         // Navigate to Chat page and pass the selected suggestion
