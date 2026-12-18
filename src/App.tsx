@@ -1,20 +1,21 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 
-// Pages
-import LandingPage from './pages/LandingPage';
-import ChatPage from './pages/ChatPage';
-import AboutPage from './pages/AboutPage';
+import HomePage from './pages/HomePage';
+import CaseStudyPage from './pages/CaseStudyPage';
 import PortfolioExport from './pages/PortfolioExport';
 
 const App: React.FC = () => {
   return (
     <Router>
       <Routes>
-        <Route path="/" element={<LandingPage />} />
-        <Route path="/chat" element={<ChatPage />} />
-        <Route path="/about" element={<AboutPage />} />
+        <Route path="/" element={<HomePage />} />
+        <Route path="/work/:slug" element={<CaseStudyPage />} />
         <Route path="/portfolio-pdf" element={<PortfolioExport />} />
+        {/* Old routes from the chat-style site */}
+        <Route path="/about" element={<Navigate to="/#about" replace />} />
+        <Route path="/chat" element={<Navigate to="/" replace />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </Router>
   );

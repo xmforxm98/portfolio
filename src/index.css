@@ -4,103 +4,83 @@
 
 @layer base {
   :root {
-    --background: 44 20% 98%;
-    --foreground: 0 0% 10%;
-    --card: 0 0% 100%;
-    --card-foreground: 0 0% 10%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 10%;
-    --primary: 0 0% 10%;
-    --primary-foreground: 0 0% 98%;
-    --secondary: 44 10% 95%;
-    --secondary-foreground: 0 0% 15%;
-    --muted: 44 10% 95%;
-    --muted-foreground: 0 0% 45%;
-    --accent: 44 10% 95%;
-    --accent-foreground: 0 0% 10%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
+    /* Swiss minimal palette */
+    --ink: 10 10 10;
+    --mute: 112 112 112;
+    --rule: 229 229 229;
+    --paper: 244 244 242;
+    --signal: 228 0 43;
+
+    /* legacy tokens (still used by /portfolio-pdf) */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 4%;
     --border: 0 0% 90%;
-    --input: 0 0% 90%;
-    --ring: 0 0% 10%;
-    --radius: 1rem;
+    --muted-foreground: 0 0% 44%;
+    --radius: 0rem;
 
-    --font-serif: 'Instrument Serif', serif;
-    --font-sans: 'Inter', sans-serif;
+    --font-sans: 'Inter', system-ui, sans-serif;
+    --font-display: 'Inter Tight', 'Inter', system-ui, sans-serif;
   }
-}
 
-@layer base {
-  * {
-    @apply border-border;
+  html {
+    scroll-behavior: smooth;
   }
 
   body {
-    @apply bg-background text-foreground font-sans antialiased overflow-y-scroll;
+    @apply bg-white text-ink font-sans antialiased;
+    font-feature-settings: 'ss01', 'cv11';
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: rgb(var(--signal));
+    color: white;
   }
 }
 
-/* Custom Scrollbar */
-::-webkit-scrollbar {
-  width: 6px;
-}
-
-::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-::-webkit-scrollbar-thumb {
-  background: rgba(0, 0, 0, 0.05);
-  border-radius: 10px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: rgba(0, 0, 0, 0.1);
-}
-
-.paper-texture {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  opacity: 0.04;
-  z-index: 1000;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-  filter: contrast(110%) brightness(100%);
-}
-
-.suggestion-btn {
-  /* Tailwind 클래스들 */
-  @apply px-6 py-3 rounded-full border border-black/[0.04] bg-white/40 backdrop-blur-3xl;
-  @apply text-[11px] font-black tracking-[0.1em] text-gray-400 cursor-pointer transition-all;
-  @apply hover:bg-white/80 hover:text-black hover:-translate-y-1 active:scale-95 uppercase;
-
-  /* shadow 대신 CSS 표준 box-shadow를 사용하여 Tailwind 포스트프로세서 에러 방지 */
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
-}
-
-@keyframes dot-bounce {
-
-  0%,
-  100% {
-    transform: translateY(0);
-    opacity: 0.3;
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-[1600px] px-5 md:px-10;
   }
 
-  50% {
-    transform: translateY(-4px);
-    opacity: 1;
+  .display {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.035em;
+  }
+
+  .label {
+    @apply text-[11px] font-medium uppercase tracking-[0.08em];
+  }
+
+  .link-u {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  .link-u:hover,
+  .link-u:focus-visible {
+    background-size: 100% 1px;
   }
 }
 
-.dot {
-  @apply w-1.5 h-1.5 bg-black/20 rounded-full inline-block;
-  animation: dot-bounce 1s infinite;
+:focus-visible {
+  outline: 2px solid rgb(var(--signal));
+  outline-offset: 2px;
 }
 
-/* Modal Scroll Lock Fix */
-body.modal-open {
-  overflow: hidden;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
