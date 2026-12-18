@@ -10,7 +10,7 @@ export const allProjects: Project[] = [
         color: "#0a0a0a",
         span: "md:col-span-3",
         dark: true,
-        coverImage: "/images/ai_chat_hero.png",
+        coverImage: "/images/ai_chat_hero.webp",
         previewUrl: "https://nexus-ai-flax.vercel.app",
         duration: "12 Weeks (20+ Screens)",
         tools: ["Figma", "Rive", "Cursor", "Jupyter Notebook", "Photoshop", "Illustrator"],
@@ -40,9 +40,9 @@ export const allProjects: Project[] = [
             ],
             solutions: [
                 "Optimized layout options (Floating, SidePanel, FullScreen) based on user type and task nature.",
-                "reused existing dashboard widget systems for AI response visualization to ensure consistency.",
+                "Reused existing dashboard widget systems for AI response visualization to ensure consistency.",
                 "Applied modern gradients and latest AI trends to establish a technical frontier brand image.",
-                "collaborated with motion designers for a Rive-based animation pipeline providing diverse feedback.",
+                "Collaborated with motion designers for a Rive-based animation pipeline providing diverse feedback.",
                 "Implemented interactive motions (Drag & Drop, @mentions) to enhance the conversational environment."
             ]
         },
@@ -51,9 +51,9 @@ export const allProjects: Project[] = [
                 title: "Flexible Layout System",
                 desc: "Designed three distinct layouts to prioritize different working styles.",
                 items: [
-                    { title: "Floating Assistant", desc: "For quick queries without losing screen real estate.", image: "/images/popup.png" },
-                    { title: "Side Panel (L/R)", desc: "For deeper collaboration and multitasking with the main dashboard.", image: "/images/Sidepanel.png" },
-                    { title: "Full Screen Widget", desc: "For intensive data analysis and reporting.", image: "/images/Fullscreen.png" }
+                    { title: "Floating Assistant", desc: "For quick queries without losing screen real estate.", image: "/images/popup.webp" },
+                    { title: "Side Panel (L/R)", desc: "For deeper collaboration and multitasking with the main dashboard.", image: "/images/Sidepanel.webp" },
+                    { title: "Full Screen Widget", desc: "For intensive data analysis and reporting.", image: "/images/Fullscreen.webp" }
                 ]
             },
             {
@@ -84,27 +84,27 @@ export const allProjects: Project[] = [
                     {
                         title: "Seamless Drag & Drop",
                         desc: "Directly attach data assets to the strategy by dragging cards into the workspace.",
-                        image: "/images/motion_drag.png"
+                        image: "/images/motion_drag.webp"
                     },
                     {
                         title: "Contextual Menu",
                         desc: "Immediate access to AI Chat or deep analysis right from the asset card.",
-                        image: "/images/motion_menu.png"
+                        image: "/images/motion_menu.webp"
                     },
                     {
-                        title: "Contextual Refencing (@)",
+                        title: "Contextual Referencing (@)",
                         desc: "Mention specific files or logs in chat using the @ trigger for faster interaction.",
-                        image: "/images/motion_search.png"
+                        image: "/images/motion_search.webp"
                     },
                     {
                         title: "Multi-Asset Discussion",
                         desc: "Simultaneously handle multiple attached files within a single conversational thread.",
-                        image: "/images/motion_chat_assets.png"
+                        image: "/images/motion_chat_assets.webp"
                     },
                     {
                         title: "Verification Logs",
                         desc: "Transparently display AI processing status and data integrity markers.",
-                        image: "/images/motion_logs.png"
+                        image: "/images/motion_logs.webp"
                     }
                 ]
             },
@@ -113,20 +113,20 @@ export const allProjects: Project[] = [
                 desc: "Developed a modular library of 14+ specialized widgets designed for high-density intelligence analysis.",
                 layout: "grid",
                 items: [
-                    { title: "Live Event Stream", desc: "Real-time monitoring of incoming data packets and system triggers.", image: "/images/widget1.png" },
-                    { title: "Entity Map", desc: "Visualizing complex relationships between data nodes and actors.", image: "/images/widget2.png" },
-                    { title: "Temporal Analysis", desc: "Tracking chronology and sequence of events across multiple sources.", image: "/images/widget3.png" },
-                    { title: "Geospatial Intelligence", desc: "Interactive mapping of data points to physical coordinate systems.", image: "/images/widget4.png" },
-                    { title: "Narrative Summary", desc: "AI-generated natural language insights from unstructured data.", image: "/images/widget5.png" },
-                    { title: "Media Forensics", desc: "Deep analysis of audio and video assets for investigative leads.", image: "/images/widget6.png" },
-                    { title: "Behavioral Patterns", desc: "Identifying anomalous activity through pattern recognition models.", image: "/images/widget7.png" },
-                    { title: "Sentiment Engine", desc: "Contextual tone analysis of communication logs and social feeds.", image: "/images/widget8.png" },
-                    { title: "Cross-Border Flow", desc: "Mapping international data transfers and transit pathways.", image: "/images/widget9.png" },
-                    { title: "Trigger Hub", desc: "Managing automated alerts and proactive system responses.", image: "/images/widget14.png" },
-                    { title: "Identity Resolution", desc: "Merging fragmented data points into unified subject profiles.", image: "/images/widget10.png" },
-                    { title: "Risk Scoring Matrix", desc: "Multi-factor threat evaluation using weighted algorithmic scoring.", image: "/images/widget11.png" },
-                    { title: "Resource Monitor", desc: "Tracking AI processing efficiency and computational load.", image: "/images/widget13.png" },
-                    { title: "Collaborative Dossier", desc: "Shared investigation workspace for multi-user coordination.", image: "/images/widget12.png" }
+                    { title: "Live Event Stream", desc: "Real-time monitoring of incoming data packets and system triggers.", image: "/images/widget1.webp" },
+                    { title: "Entity Map", desc: "Visualizing complex relationships between data nodes and actors.", image: "/images/widget2.webp" },
+                    { title: "Temporal Analysis", desc: "Tracking chronology and sequence of events across multiple sources.", image: "/images/widget3.webp" },
+                    { title: "Geospatial Intelligence", desc: "Interactive mapping of data points to physical coordinate systems.", image: "/images/widget4.webp" },
+                    { title: "Narrative Summary", desc: "AI-generated natural language insights from unstructured data.", image: "/images/widget5.webp" },
+                    { title: "Media Forensics", desc: "Deep analysis of audio and video assets for investigative leads.", image: "/images/widget6.webp" },
+                    { title: "Behavioral Patterns", desc: "Identifying anomalous activity through pattern recognition models.", image: "/images/widget7.webp" },
+                    { title: "Sentiment Engine", desc: "Contextual tone analysis of communication logs and social feeds.", image: "/images/widget8.webp" },
+                    { title: "Cross-Border Flow", desc: "Mapping international data transfers and transit pathways.", image: "/images/widget9.webp" },
+                    { title: "Trigger Hub", desc: "Managing automated alerts and proactive system responses.", image: "/images/widget14.webp" },
+                    { title: "Identity Resolution", desc: "Merging fragmented data points into unified subject profiles.", image: "/images/widget10.webp" },
+                    { title: "Risk Scoring Matrix", desc: "Multi-factor threat evaluation using weighted algorithmic scoring.", image: "/images/widget11.webp" },
+                    { title: "Resource Monitor", desc: "Tracking AI processing efficiency and computational load.", image: "/images/widget13.webp" },
+                    { title: "Collaborative Dossier", desc: "Shared investigation workspace for multi-user coordination.", image: "/images/widget12.webp" }
                 ]
             }
         ],
@@ -134,7 +134,7 @@ export const allProjects: Project[] = [
             collection: {
                 title: "Raw Data Preview",
                 desc: "We captured raw interaction logs to analyze how users actually behave when AI responses are slow.",
-                image: "/images/PNG image.png",
+                image: "/images/PNG image.webp",
                 details: [
                     { label: "Column 'is_abandoned'", value: "Tracks if users leave when waiting time exceeds 8.5s or 30s." },
                     { label: "Column 'trust_score'", value: "Measures why users lose trust in complex Video/Audio widgets during long waits." }
@@ -144,7 +144,7 @@ export const allProjects: Project[] = [
             abandonmentAnalysis: {
                 title: "User Patience Levels",
                 desc: "We analyzed how long different users are willing to wait for AI answers based on their goals.",
-                image: "/images/graph.png",
+                image: "/images/graph.webp",
                 results: [
                     { title: "General Tasks (8.5s Limit)", desc: "Users lose patience quickly after 8.5 seconds for simple questions. They expect almost instant answers." },
                     { title: "Research Tasks (30s Limit)", desc: "For deep analysis, users wait up to 30 seconds because they value the high-quality results." }
@@ -154,7 +154,7 @@ export const allProjects: Project[] = [
             feedbackAnalysis: {
                 title: "User Behavior & Feedback",
                 desc: "We tracked what users do after getting an AI response to see if they were happy with the result.",
-                image: "/images/Chart.png",
+                image: "/images/Chart.webp",
                 metrics: [
                     { title: "Retention", desc: "Did the user come back to use the same widget again for similar tasks?" },
                     { title: "Utility", desc: "Did they download or share the generated files (PDF/Video)?" },
@@ -175,17 +175,17 @@ export const allProjects: Project[] = [
             strategyRefinement: {
                 title: "Design Evaluation & Insights",
                 desc: "We confirmed that it's not simply 'waiting time', but the 'Value of Waiting (Reward)' that determines abandonment. 8.5 seconds is the psychological 'Doherty Threshold' where users start misinterpreting delays as system errors.",
-                image: "/images/table.png",
+                image: "/images/table.webp",
                 subSections: [
                     {
                         title: "Contextual Feedback Strategy",
                         desc: "For waits exceeding 10s, we introduce Skeleton UI tailored to widget types and real-time logs with a 'Cancel' option to maintain user perceived control.",
-                        images: ["/images/skeltonui.png", "/images/log.png"]
+                        images: ["/images/skeltonui.webp", "/images/log.webp"]
                     },
                     {
                         title: "Reliability-based UX Pivot",
                         desc: "If predicted reliability is < 80%, we pivot to a 'Partial Success' UI rather than forcing a long wait. We also use 'Labor Illusion' by visualizing data volume to justify processing time.",
-                        images: ["/images/Sensor.png", "/images/Predictive.png"]
+                        images: ["/images/Sensor.webp", "/images/Predictive.webp"]
                     }
                 ]
             },
@@ -209,23 +209,23 @@ export const allProjects: Project[] = [
         color: "#881337",
         span: "md:col-span-2",
         dark: true,
-        coverImage: "/images/play2_thumb.png",
+        coverImage: "/images/play2_thumb.webp",
         duration: "Strategic Pivot Phase",
         tools: ["Framer", "Figma", "User Testing", "Data Analysis"],
         role: "Co-founder / UX/UI Specialist",
         overview: "The company designed a strategic phase to pivot from a record-oriented productivity app to a commerce-based reservation service to drive tangible revenue. Based on co-founder insights, we established an initial hypothesis: 'If we address the unsatisfactory automated environments and complex UX of legacy booking platforms, users will favor a more convenient service even at a premium.' We then designed the UI/UX to maximize user convenience and integrated technical solutions to validate the business model's potential.",
-        overviewImage: "/images/play2.png",
+        overviewImage: "/images/play2.webp",
         appStoreUrl: "https://apps.apple.com/us/app/pl-y2/id1159328039",
         implementation: [
             {
                 title: "CHAPTER 1: Redefining the Problem through Research",
                 desc: "To validate our initial hypothesis, we conducted an open survey with 2,400 participants and follow-up in-depth interviews (IDI) with heavy users (attending 2+ times/week). The results revealed that the real bottleneck wasn't server instability, but the fatigue caused by macro-based illegal booking seizing premium seats. This exhaustion from previous failures and re-selection—a 'sense of helplessness regarding booking success'—was the core pain point. Consequently, we pivoted our goal from technical optimization to designing fair booking opportunities via anti-macro initiatives.",
-                image: "/images/play2-1.png"
+                image: "/images/play2-1.webp"
             },
             {
                 title: "CHAPTER 2: Limitations of Technical Barriers and Discovery of a New Approach",
                 desc: "The first alternative considered to block macros was strengthening text-based CAPTCHA, a common practice among legacy booking platforms. However, through high-fidelity (Hi-Fi) prototypes created using Framer and user testing (UT) at actual theater sites, we identified unexpected side effects. Strengthened CAPTCHA acted more as an entry barrier that increased booking time for general users rather than effectively stopping macros. While users struggled with complex characters, macros seized remaining seats even faster, leading to a greater sense of psychological deprivation. A decisive insight gained from interviews was the behavior pattern of heavy users, who showed high involvement by waiting an hour before opening. Consequently, we pivoted our UX strategy to leverage the user's 'prepared time and active participation' as a core system resource, rather than focusing on controlling the 'physical speed' of macros.",
-                image: "/images/play2-2.png"
+                image: "/images/play2-2.webp"
             },
             {
                 title: "CHAPTER 3: Redesigning Processes and Data-Driven Filtering",
@@ -235,34 +235,34 @@ export const allProjects: Project[] = [
                     {
                         title: "Pre-selection Session",
                         desc: "A strategic waiting period that validates user intent and distributes server load before peak traffic.",
-                        image: "/images/play2-3.png"
+                        image: "/images/play2-3.webp"
                     },
                     {
                         title: "Multi-dimensional Filtering",
                         desc: "Advanced search options (date, cast, time) to help users quickly identify their preferred sessions amidst complex conditions.",
-                        image: "/images/play2-4.png"
+                        image: "/images/play2-4.webp"
                     },
                     {
                         title: "UI Solution: Real-time Congestion Visualization",
                         desc: "Exposed real-time click density on seats. This allowed users to intuitively gauge competition and strategically move to less contested areas, naturally distributing system load and increasing individual booking success.",
-                        image: "/images/play2-5.png"
+                        image: "/images/play2-5.webp"
                     },
                     {
                         title: "Log Analysis: Filtering Abnormal Behavior Patterns",
                         desc: "Analyzed click logs to identify mechanical macro reactions (e.g., 0.001s response times). By extracting 'valid data within human range', we built a Raffle system that prioritizes genuine users, effectively neutralizing technical advantages of bots.",
-                        image: "/images/play2-8.png"
+                        image: "/images/play2-8.webp"
                     },
                     {
                         title: "Intelligent Re-booking Loop",
                         desc: "Designed a loop that maintains previous selection data (cast, date) upon booking failure, allowing immediate alternative seat selection and minimizing exploration costs.",
-                        image: "/images/play2-6.png"
+                        image: "/images/play2-6.webp"
                     }
                 ]
             },
             {
                 title: "CHAPTER 4: Designing Async Payment UX to Overcome Technical Bottlenecks",
-                desc: "Under stress tests, we found that our internal logic held but third-party payment gateways crashed. realizing we couldn't fix external infrastructure, we designed a sequence-shifted UX flow: 'Pre-emptive Reservation with Async Sequential Payment'. Users secure seats immediately, and the system processes transactions within 3 hours as traffic stabilizes.",
-                image: "/images/play2-7.png",
+                desc: "Under stress tests, we found that our internal logic held but third-party payment gateways crashed. Realizing we couldn't fix external infrastructure, we designed a sequence-shifted UX flow: 'Pre-emptive Reservation with Async Sequential Payment'. Users secure seats immediately, and the system processes transactions within 3 hours as traffic stabilizes.",
+                image: "/images/play2-7.webp",
                 layout: "full",
                 items: [
                     {
@@ -304,8 +304,7 @@ export const allProjects: Project[] = [
         color: "#1e1e1e",
         span: "md:col-span-1",
         dark: true,
-        coverImage: "/images/ds1.png",
-        previewUrl: "https://dashboardbu-cjysu473j-xmforxm98s-projects.vercel.app",
+        coverImage: "/images/ds1.webp",
         duration: "6 Months (Internal Tool)",
         tools: ["Figma Variables", "React", "D3.js", "Storybook"],
         role: "Lead Product Designer (Design System)",
@@ -314,7 +313,7 @@ export const allProjects: Project[] = [
             {
                 title: "CHAPTER 1: Scalable Chart System (Atomic Structure)",
                 desc: "I led the design of the 'Scalable Chart System,' the core of the dashboard builder. To solve the issue where fixed chart assets couldn't adapt to variable grid systems, I built a component hierarchy based on an Inheritance Structure (Base Component → Chart Engine → Widget Wrapper). This allows dashboards to be built by dragging widget handles, instantly yielding optimized views for any grid size.",
-                image: "/images/ds2.png"
+                image: "/images/ds2.webp"
             },
             {
                 title: "CHAPTER 2: Base Component & Engine Configuration",
@@ -324,12 +323,12 @@ export const allProjects: Project[] = [
                     {
                         title: "Base Component: Data",
                         desc: "Conducted exhaustive data setup for 12 chart types to ensure a robust foundation.",
-                        image: "/images/ds3.png"
+                        image: "/images/ds3.webp"
                     },
                     {
                         title: "Chart Engine & Widget Wrapper",
                         desc: "Designed the rendering and interaction rules that power the visualization experience.",
-                        image: "/images/ds4.png"
+                        image: "/images/ds4.webp"
                     }
                 ]
             },
@@ -345,12 +344,12 @@ export const allProjects: Project[] = [
                     {
                         title: "Slot-based Architecture",
                         desc: "Flexible slots that optimize layouts for everything from single metrics to complex comparison charts.",
-                        image: "/images/ds5.png"
+                        image: "/images/ds5.webp"
                     },
                     {
                         title: "Auto-Responsive & Property Sync",
                         desc: "Dynamic stacking for mobile views and 1:1 property mapping between Figma and Code.",
-                        image: "/images/ds6.png"
+                        image: "/images/ds6.webp"
                     }
                 ]
             },
@@ -361,15 +360,15 @@ export const allProjects: Project[] = [
                 items: [
                     {
                         title: "Dashboard",
-                        image: "/images/ds1.png"
+                        image: "/images/ds1.webp"
                     },
                     {
                         title: "System Overview",
-                        image: "/images/ds7.png"
+                        image: "/images/ds7.webp"
                     },
                     {
                         title: "Dashboard Builder",
-                        image: "/images/ds8.png"
+                        image: "/images/ds8.webp"
                     }
                 ]
             }
@@ -383,7 +382,7 @@ export const allProjects: Project[] = [
         color: "#0a0a0a",
         span: "md:col-span-1",
         dark: true,
-        coverImage: "/images/pocket1.png",
+        coverImage: "/images/pocket1.webp",
         duration: "3 Months (Solo Launch)",
         appStoreUrl: "https://apps.apple.com/us/app/secret-pocket/id6755483422",
         tools: ["SwiftUI", "Apple CryptoKit", "Local Auth", "Figma"],
@@ -412,7 +411,7 @@ export const allProjects: Project[] = [
             {
                 title: "CHAPTER 1: Native Security & Zero-Cloud Architecture",
                 desc: "Built entirely in SwiftUI using Apple's latest security frameworks. I implemented a Zero-Knowledge architecture where sensitive data never leaves the device. Using Apple's CryptoKit and Secure Enclave, I ensured hardware-level protection for every user vault.",
-                image: "/images/pocket1.png"
+                image: "/images/pocket1.webp"
             },
             {
                 title: "CHAPTER 2: Human-Centric Security UX",
@@ -430,7 +429,7 @@ export const allProjects: Project[] = [
                 desc: "A comprehensive visual showcase of the Secret Pocket interface, demonstrating the clean, intuitive design that makes security accessible.",
                 layout: "full",
                 items: [
-                    { title: "App Interface", image: "/images/secretpocket1.png" }
+                    { title: "App Interface", image: "/images/secretpocket1.webp" }
                 ]
             },
             {
@@ -447,7 +446,7 @@ export const allProjects: Project[] = [
         color: "#2c2c2c",
         span: "md:col-span-2",
         dark: true,
-        coverImage: "/images/made1.png",
+        coverImage: "/images/made1.webp",
         duration: "Product Lifecycle Management",
         tools: ["Figma", "Notion", "Multi-Armed Bandit Concept", "Design Systems"],
         role: "Product Manager & Lead Designer",
@@ -477,31 +476,31 @@ export const allProjects: Project[] = [
             {
                 title: "CHAPTER 1: Project Architecture & Multi-Armed Bandit",
                 desc: "We developed a system that refines raw advertiser data to create campaigns on Google, Facebook, and Naver. The core engine uses the Multi-Armed Bandit model to recommend advertising campaigns in real-time, achieving maximum efficiency. As PM, I coordinated the schedule between the Data Science and Web teams, ensuring the technical logic translated perfectly into the UX.",
-                image: "/images/made2.png"
+                image: "/images/made2.webp"
             },
             {
                 title: "CHAPTER 2: Strategic Planning & Process Management",
                 desc: "I defined the solution requirements and built detailed specifications. By establishing a WBS (Work Breakdown Structure) plan, I managed the project after the initial design system construction. We shortened the development period by modifying designs in real-time with team members to meet evolving technical requirements.",
-                image: "/images/made3.png"
+                image: "/images/made3.webp"
             },
             {
                 title: "CHAPTER 3: Information Architecture & User Flow",
                 desc: "I designed the IA for two distinct user groups: Advertisers and Marketers. This dual-perspective approach ensured that advertisers could easily track performance while marketers had the tools to link accounts and optimize campaign execution.",
-                image: "/images/made4.png"
+                image: "/images/made4.webp"
             },
             {
                 title: "CHAPTER 4: Design System & Scalable implementation",
                 desc: "I built a comprehensive design system including common components like buttons, inputs, and feedback messages. This 'Single Source of Truth' allowed us to move quickly to high-fidelity screen design and significantly reduced frontend development time.",
-                image: "/images/made5.png"
+                image: "/images/made5.webp"
             },
             {
                 title: "CHAPTER 5: Solution Result (Visual Showcase)",
                 desc: "The final solution consists of 40+ screens. 18 screens were dedicated to the Advertiser side (performance tracking, ad creation) and 22 screens for the Marketer side (account linking, marketing execution, verification).",
                 layout: "full",
                 items: [
-                    { title: "Advertiser Hub", icon: <ArrowUpRight />, image: "/images/made6.png" },
-                    { title: "Marketer Control Center", icon: <ArrowUpRight />, image: "/images/made7.png" },
-                    { title: "Performance Analysis", icon: <ArrowUpRight />, image: "/images/made8.png" }
+                    { title: "Advertiser Hub", icon: <ArrowUpRight />, image: "/images/made6.webp" },
+                    { title: "Marketer Control Center", icon: <ArrowUpRight />, image: "/images/made7.webp" },
+                    { title: "Performance Analysis", icon: <ArrowUpRight />, image: "/images/made8.webp" }
                 ]
             },
             {
@@ -509,12 +508,12 @@ export const allProjects: Project[] = [
                 desc: "To maintain consistency across the entire AI ecosystem, we successfully extended the MADE design system to a new AI analysis dashboard. By reusing proven components and layout grids, we maintained brand identity while dramatically shortening implementation speed for subsequent products.",
                 layout: "grid",
                 items: [
-                    { title: "Dashboard Overview", image: "/images/made9.png" },
-                    { title: "Data Visualization", image: "/images/made10.png" },
-                    { title: "Intelligence Feed", image: "/images/made11.png" },
-                    { title: "System Monitoring", image: "/images/made12.png" },
-                    { title: "User Analytics", image: "/images/made13.png" },
-                    { title: "Global Controls", image: "/images/made14.png" }
+                    { title: "Dashboard Overview", image: "/images/made9.webp" },
+                    { title: "Data Visualization", image: "/images/made10.webp" },
+                    { title: "Intelligence Feed", image: "/images/made11.webp" },
+                    { title: "System Monitoring", image: "/images/made12.webp" },
+                    { title: "User Analytics", image: "/images/made13.webp" },
+                    { title: "Global Controls", image: "/images/made14.webp" }
                 ]
             }
         ]
@@ -528,7 +527,7 @@ export const allProjects: Project[] = [
         span: "md:col-span-1",
         dark: true,
         duration: "2 Months",
-        coverImage: "/images/inner1.png",
+        coverImage: "/images/inner1.webp",
         tools: ["Flutter", "Midjourney", "Cursor (AI)", "Python", "Firebase"],
         role: "Maker (AI Assistance)",
         overview: "An experimental 'Vibe Coding' project exploring how ancient Eastern philosophy (Saju) can be reinterpreted through modern Data UX and Generative AI. This project modernizes 'Fortune Telling' into a sophisticated self-reflection tool, stripping away superstition to focus on psychological archetypes.",
@@ -556,17 +555,17 @@ export const allProjects: Project[] = [
             {
                 title: "CHAPTER 1: Modernizing Archaic Texts with AI",
                 desc: "Using Python and Generative AI to translate complex, archaic Eastern philosophy into modern psychological archetypes. I built a processing pipeline that identifies core behavioral patterns and maps them to contemporary insights.",
-                image: "/images/ediosfati.png"
+                image: "/images/ediosfati.webp"
             },
             {
                 title: "CHAPTER 2: Immersive Generative Aesthetics",
                 desc: "Leveraging Midjourney to create a unique visual language that bridges ancient mysticism with contemporary design. I generated 50+ unique tarot-style assets to visualize abstract fortune concepts, creating an immersive, mystical experience.",
-                image: "/images/InnerFive1.png",
+                image: "/images/InnerFive1.webp",
                 layout: "grid",
                 items: [
-                    { title: "Archetype Visualization I", image: "/images/edios2.png" },
-                    { title: "Archetype Visualization II", image: "/images/edios3.png" },
-                    { title: "Archetype Visualization III", image: "/images/edios4.png" }
+                    { title: "Archetype Visualization I", image: "/images/edios2.webp" },
+                    { title: "Archetype Visualization II", image: "/images/edios3.webp" },
+                    { title: "Archetype Visualization III", image: "/images/edios4.webp" }
                 ]
             },
 
@@ -580,7 +579,7 @@ export const allProjects: Project[] = [
         color: "#212529",
         span: "md:col-span-1",
         dark: true,
-        coverImage: "/images/citroen.png",
+        coverImage: "/images/citroen.webp",
         duration: "3 Months",
         tools: ["Adobe XD", "Photoshop", "After Effects", "Illustrator"],
         role: "UI/UX Designer",
@@ -611,8 +610,8 @@ export const allProjects: Project[] = [
                 desc: "Exploring how autonomous driving technology and wearable devices can harmonize to create a new type of driver engagement.",
                 layout: "full",
                 items: [
-                    { title: " Citroën Vision I", image: "/images/14.png" },
-                    { title: "Citroën Vision II", image: "/images/15.png" }
+                    { title: " Citroën Vision I", image: "/images/14.webp" },
+                    { title: "Citroën Vision II", image: "/images/15.webp" }
                 ]
             },
             {
@@ -620,8 +619,8 @@ export const allProjects: Project[] = [
                 desc: "Defining the core movements and logic that allow intuitive control of the vehicle's autonomous systems.",
                 layout: "full",
                 items: [
-                    { title: "Interaction Logic I", image: "/images/16.png" },
-                    { title: "Interaction Logic II", image: "/images/17.png" }
+                    { title: "Interaction Logic I", image: "/images/16.webp" },
+                    { title: "Interaction Logic II", image: "/images/17.webp" }
                 ]
             },
             {
@@ -629,8 +628,8 @@ export const allProjects: Project[] = [
                 desc: "Crafting a clear, responsive interface optimized for small wearable screens and rapid interactions.",
                 layout: "full",
                 items: [
-                    { title: "UI Design I", image: "/images/18.png" },
-                    { title: "UI Design II", image: "/images/19.png" }
+                    { title: "UI Design I", image: "/images/18.webp" },
+                    { title: "UI Design II", image: "/images/19.webp" }
                 ]
             },
             {
@@ -638,8 +637,8 @@ export const allProjects: Project[] = [
                 desc: "A holistic view of the integrated system connecting the user, the watch, and the autonomous vehicle.",
                 layout: "full",
                 items: [
-                    { title: "Ecosystem I", image: "/images/20.png" },
-                    { title: "Ecosystem II", image: "/images/21.png" }
+                    { title: "Ecosystem I", image: "/images/20.webp" },
+                    { title: "Ecosystem II", image: "/images/21.webp" }
                 ]
             }
         ]
@@ -652,7 +651,7 @@ export const allProjects: Project[] = [
         color: "#064e3b",
         span: "md:col-span-1",
         dark: true,
-        coverImage: "/images/skoda1.png",
+        coverImage: "/images/skoda1.webp",
         duration: "Concept Phase (Collaborative)",
         tools: ["After Effects", "Adobe XD", "Cinema 4D", "Illustrator"],
         role: "HMI & Motion Designer",
@@ -682,12 +681,12 @@ export const allProjects: Project[] = [
             {
                 title: "CHAPTER 1: Reimagining the Dashboard as a Lifestyle Hub",
                 desc: "The Vision E features a panoramic display spanning the entire cockpit. I proposed various in-car activities such as ticket booking, real-time information feeds, and E-Books, integrated with a seamless payment ecosystem to utilize the dashboard as an interactive canvas.",
-                image: "/images/skoda1.png"
+                image: "/images/skoda1.webp"
             },
             {
                 title: "CHAPTER 2: Touring On Trip (Location-Based Concierge)",
                 desc: "I developed the 'Touring On Trip' service, which delivers location-aware local insights and services. This feature received highly positive feedback for transforming the commute into a journey of discovery, proving the potential of autonomous vehicles as personalized service platforms.",
-                image: "/images/skoda2.png"
+                image: "/images/skoda2.webp"
             },
             {
                 title: "EPILOGUE: Results & Global Impact",
@@ -698,27 +697,26 @@ export const allProjects: Project[] = [
 ];
 
 export const experienceData: Experience[] = [
-    { year: "2026 - Present", role: "Independent AI Product Designer", company: "Independent / Fractional", location: "Remote", desc: "2-week AI UX sprints, design systems, data-dense B2B products" },
+    { year: "2026 - Present", role: "Lead Designer", company: "The Utopia Studio", location: "Doha - Qatar", desc: "Product interfaces and brand design with founders; created Ceramic, the Studio's design system" },
     { year: "2023 - 2026", role: "AI UX/UI Designer", company: "Presight.ai", location: "Abu Dhabi - UAE", desc: "AI Solution Platform (G42)" },
     { year: "2022 - 2023", role: "Co-Founder", company: "RedKurtain, Inc.", location: "Seoul - South Korea", desc: "PL@Y2 - Culture Activity App, 4th generation Musical Ticket Booking Solution" },
-    { year: "2020 - 2022", role: "Lead AI Product designer", company: "SmartMind. Inc.", location: "Seoul - South Korea", desc: "ThanoSQL, AI Solutions" },
-    { year: "2019", role: "Product Designer", company: "PSA Citroen Prolab", location: "Paris - France", desc: "Next generation light design, Autonomous car UX design" },
+    { year: "2020 - 2022", role: "Lead AI Product Designer", company: "SmartMind, Inc.", location: "Seoul - South Korea", desc: "ThanoSQL, AI Solutions" },
+    { year: "2019", role: "Product Designer", company: "PSA Citroën ProLab", location: "Paris - France", desc: "Next generation light design, Autonomous car UX design" },
     { year: "2018", role: "HMI Design Intern", company: "Aufeer Design", location: "Mlada - Czech Republic", desc: "Autonomous car HMI design" },
     { year: "2018", role: "Product Design Intern", company: "Descente & Le coq sportif Korea", location: "Seoul - South Korea", desc: "Sport bag project, UX Umbro goalkeeper gloves" },
     { year: "2017/2022", role: "Product Designer", company: "Designroad", location: "Seoul - South Korea", desc: "Product designer" }
 ];
 
 export const educationData: Education[] = [
-    { year: "2017 - 2019", degree: "MA Mobility Design", school: "Strate École de Design", location: "Paris, France", desc: "Mobilite design" },
+    { year: "2017 - 2019", degree: "MA Mobility Design", school: "Strate École de Design", location: "Paris, France", desc: "Mobility design" },
     { year: "2011 - 2017", degree: "Design Department", school: "Seoul National University S&T", location: "Seoul, Korea", desc: "Design department" }
 ];
 
 export const contactInfo = {
     email: "yongwoo.kim@strate.design",
-    phone: "+82-10-2027-1169",
     linkedin: "linkedin.com/in/aiden-yongwoo-kim",
     linkedinUrl: "https://www.linkedin.com/in/aiden-yongwoo-kim",
-    location: "Remote · UTC+3/+4"
+    location: "Doha, Qatar · UTC+3"
 };
 
 export const initialSuggestions = [

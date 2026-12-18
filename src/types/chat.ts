@@ -112,7 +112,6 @@ export interface Skill {
 
 export interface ContactData {
     email: string;
-    phone: string;
     linkedin: string;
     linkedinUrl?: string;
     location: string;

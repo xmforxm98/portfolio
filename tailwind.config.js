@@ -17,6 +17,13 @@ module.exports = {
     },
     extend: {
       colors: {
+        canvas: "rgb(var(--canvas) / <alpha-value>)",
+        raise: "rgb(var(--raise) / <alpha-value>)",
+        ink: "rgb(var(--ink) / <alpha-value>)",
+        mute: "rgb(var(--mute) / <alpha-value>)",
+        rule: "rgb(var(--rule) / <alpha-value>)",
+        paper: "rgb(var(--paper) / <alpha-value>)",
+        signal: "rgb(var(--signal) / <alpha-value>)",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
@@ -57,7 +64,7 @@ module.exports = {
         sm: "calc(var(--radius) - 4px)",
       },
       fontFamily: {
-        serif: ['var(--font-serif)', 'serif'],
+        display: ['var(--font-display)', 'sans-serif'],
         sans: ['var(--font-sans)', 'sans-serif'],
       },
     },
