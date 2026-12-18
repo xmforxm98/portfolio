@@ -1,7 +1,7 @@
 import React from 'react';
 import { allProjects, experienceData, educationData, contactInfo } from '../data/portfolio';
-import { Briefcase, Target, PenTool, Layout, CheckCircle2, BarChart3, Search, Lightbulb, User2, Mail, Phone, MapPin, Linkedin, Award, GraduationCap, Globe, Zap } from 'lucide-react';
-import yongwooProfile from '../assets/yongwoo_profile_car.png';
+import { Briefcase, Target, PenTool, Layout, CheckCircle2, BarChart3, Search, Lightbulb, User2, Mail, MapPin, Linkedin, Award, GraduationCap, Globe, Zap } from 'lucide-react';
+import aidenPortrait from '../assets/aiden_portrait.png';
 
 const PortfolioExport: React.FC = () => {
     return (
@@ -107,9 +107,9 @@ const PortfolioExport: React.FC = () => {
                     <div className="mb-12 relative">
                         <div className="w-48 h-48 rounded-full border-2 border-amber-100 p-2">
                             <img
-                                src={yongwooProfile}
-                                className="w-full h-full object-cover rounded-full"
-                                alt="Profile"
+                                src={aidenPortrait}
+                                className="w-full h-full object-cover rounded-full bg-neutral-100"
+                                alt="Aiden Kim"
                             />
                         </div>
                         <div className="absolute -bottom-2 -right-2 bg-white p-3 rounded-full shadow-lg border border-neutral-100">
@@ -118,7 +118,7 @@ const PortfolioExport: React.FC = () => {
                     </div>
 
                     <h1 className="text-6xl font-bold font-outfit text-neutral-900 tracking-tighter mb-4">
-                        YONGWOO <br /> KIM
+                        AIDEN <br /> KIM
                     </h1>
                     <div className="flex items-center gap-3 mb-8">
                         <div className="h-[1px] w-12 bg-amber-200" />
@@ -139,8 +139,8 @@ const PortfolioExport: React.FC = () => {
                         </div>
                         <div>
                             <p className="text-[9px] font-bold text-neutral-400 uppercase tracking-widest mb-1">Based In</p>
-                            <p className="text-[11px] font-semibold text-neutral-800">REMOTE · UTC+3/+4</p>
-                            <p className="text-[11px] font-semibold text-neutral-800">SEOUL, KOREA</p>
+                            <p className="text-[11px] font-semibold text-neutral-800">DOHA, QATAR</p>
+                            <p className="text-[11px] font-semibold text-neutral-800">THE UTOPIA STUDIO</p>
                         </div>
                     </div>
                 </div>
@@ -159,15 +159,12 @@ const PortfolioExport: React.FC = () => {
 
                 <header className="mb-12 flex justify-between items-start">
                     <div>
-                        <h2 className="text-3xl font-bold font-outfit text-neutral-900 mb-1 tracking-tight">Yongwoo Kim</h2>
-                        <p className="text-amber-600 font-bold text-[10px] tracking-widest uppercase mb-4">Independent AI Product Designer</p>
+                        <h2 className="text-3xl font-bold font-outfit text-neutral-900 mb-1 tracking-tight">Aiden Kim</h2>
+                        <p className="text-amber-600 font-bold text-[10px] tracking-widest uppercase mb-4">Lead Designer · The Utopia Studio</p>
 
                         <div className="flex flex-col gap-1.5">
                             <div className="flex items-center gap-2 text-[10px] text-neutral-600">
                                 <Mail size={12} className="text-neutral-400" /> {contactInfo.email}
-                            </div>
-                            <div className="flex items-center gap-2 text-[10px] text-neutral-600">
-                                <Phone size={12} className="text-neutral-400" /> {contactInfo.phone}
                             </div>
                             <div className="flex items-center gap-2 text-[10px] text-neutral-600">
                                 <MapPin size={12} className="text-neutral-400" /> {contactInfo.location}
@@ -179,7 +176,7 @@ const PortfolioExport: React.FC = () => {
                     </div>
 
                     <div className="w-24 h-24 rounded-2xl overflow-hidden border border-neutral-100">
-                        <img src={yongwooProfile} className="w-full h-full object-cover" />
+                        <img src={aidenPortrait} alt="Aiden Kim" className="w-full h-full object-cover bg-neutral-100" />
                     </div>
                 </header>
 
@@ -261,7 +258,7 @@ const PortfolioExport: React.FC = () => {
                 </div>
 
                 <footer className="mt-8 pt-6 border-t border-neutral-50 flex justify-between items-center text-[8px] text-neutral-400 uppercase font-black tracking-widest">
-                    <div>Yongwoo Kim — Resume 2026</div>
+                    <div>Aiden Kim — Resume 2026</div>
                     <div className="flex gap-4">
                         <span>LinkedIn: aiden-yongwoo-kim</span>
                         <span>Email: yongwoo.kim@strate.design</span>

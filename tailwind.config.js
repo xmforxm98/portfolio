@@ -17,6 +17,8 @@ module.exports = {
     },
     extend: {
       colors: {
+        canvas: "rgb(var(--canvas) / <alpha-value>)",
+        raise: "rgb(var(--raise) / <alpha-value>)",
         ink: "rgb(var(--ink) / <alpha-value>)",
         mute: "rgb(var(--mute) / <alpha-value>)",
         rule: "rgb(var(--rule) / <alpha-value>)",

@@ -4,22 +4,26 @@
 
 @layer base {
   :root {
-    /* Swiss minimal palette */
-    --ink: 10 10 10;
-    --mute: 112 112 112;
-    --rule: 229 229 229;
-    --paper: 244 244 242;
-    --signal: 228 0 43;
+    /* Notion dark palette */
+    --canvas: 25 25 25;      /* #191919 page */
+    --paper: 32 32 32;       /* #202020 cards, callouts */
+    --raise: 37 37 37;       /* #252525 hover */
+    --ink: 255 255 255;      /* text, used with opacity */
+    --mute: 155 155 155;     /* #9B9B9B secondary text */
+    --rule: 47 47 47;        /* #2F2F2F dividers */
+    --signal: 35 131 226;    /* #2383E2 Notion blue */
 
     /* legacy tokens (still used by /portfolio-pdf) */
-    --background: 0 0% 100%;
-    --foreground: 0 0% 4%;
-    --border: 0 0% 90%;
-    --muted-foreground: 0 0% 44%;
-    --radius: 0rem;
+    --background: 0 0% 10%;
+    --foreground: 0 0% 92%;
+    --border: 0 0% 18%;
+    --muted-foreground: 0 0% 61%;
+    --radius: 0.375rem;
 
-    --font-sans: 'Inter', system-ui, sans-serif;
-    --font-display: 'Inter Tight', 'Inter', system-ui, sans-serif;
+    --font-sans: 'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, sans-serif;
+    --font-display: 'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, sans-serif;
+
+    color-scheme: dark;
   }
 
   html {
@@ -27,30 +31,30 @@
   }
 
   body {
-    @apply bg-white text-ink font-sans antialiased;
-    font-feature-settings: 'ss01', 'cv11';
+    @apply bg-canvas text-ink/[0.87] font-sans antialiased;
+    font-feature-settings: 'cv11';
     text-rendering: optimizeLegibility;
   }
 
   ::selection {
-    background: rgb(var(--signal));
-    color: white;
+    background: rgb(var(--signal) / 0.35);
   }
 }
 
 @layer components {
   .wrap {
-    @apply mx-auto w-full max-w-[1600px] px-5 md:px-10;
+    @apply mx-auto w-full max-w-[1280px] px-5 md:px-12;
   }
 
   .display {
     font-family: var(--font-display);
-    font-weight: 500;
-    letter-spacing: -0.035em;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: rgb(var(--ink) / 0.94);
   }
 
   .label {
-    @apply text-[11px] font-medium uppercase tracking-[0.08em];
+    @apply text-[13px] font-normal text-mute;
   }
 
   .link-u {
@@ -58,18 +62,40 @@
     background-size: 0% 1px;
     background-position: 0 100%;
     background-repeat: no-repeat;
-    transition: background-size 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+    transition: background-size 0.6s cubic-bezier(0.16, 1, 0.3, 1);
   }
 
   .link-u:hover,
   .link-u:focus-visible {
     background-size: 100% 1px;
   }
+
+  /* Slow image settle on hover */
+  .slow-zoom {
+    transition: transform 1.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  /* Notion-style hover block */
+  .block-hover {
+    @apply rounded-md transition-colors duration-300 hover:bg-ink/[0.055];
+  }
 }
 
 :focus-visible {
   outline: 2px solid rgb(var(--signal));
   outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--ink) / 0.12);
+  border-radius: 10px;
+  border: 3px solid rgb(var(--canvas));
 }
 
 @media (prefers-reduced-motion: reduce) {
